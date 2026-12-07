@@ -184,6 +184,7 @@ I write about technology, practical implementations, architecture and lessons fr
 
 ---
 
+
 ## 📊 GitHub — Engineering in Public
 
 *Code, experiments and contributions.*
@@ -205,14 +206,14 @@ I write about technology, practical implementations, architecture and lessons fr
 
 **🏆 PERFORMANCE & RANKING**
 
-<img src="https://github-readme-stats.vercel.app/api?username=Er-Devanshu&show_icons=true&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&icon_color=38BDF8&text_color=C9D1D9&ring_color=58A6FF&rank_icon=percentile&show=prs_merged,prs_merged_percentage&card_width=390" width="100%" alt="GitHub statistics and percentile ranking"/>
+<img src="https://github-stats-extended.vercel.app/api?username=Er-Devanshu&show_icons=true&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&icon_color=38BDF8&text_color=C9D1D9&ring_color=58A6FF&rank_icon=percentile&show=prs_merged,prs_merged_percentage&number_precision=0&card_width=390" width="100%" alt="GitHub statistics and percentile ranking"/>
 
 </td>
 <td width="28%" align="center" valign="middle">
 
 **💻 LANGUAGES**
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Er-Devanshu&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&hide=Jupyter%20Notebook&langs_count=5&card_width=280" width="100%" alt="Programming language distribution"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Er-Devanshu&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&hide=Jupyter%20Notebook&langs_count=5&number_precision=0&card_width=280" width="100%" alt="Programming language distribution"/>
 
 </td>
 <td width="30%" align="center" valign="middle">
@@ -229,7 +230,7 @@ I write about technology, practical implementations, architecture and lessons fr
 
 **📈 CONTRIBUTION HISTORY**
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Er-Devanshu&bg_color=0D1117&color=58A6FF&line=38BDF8&point=FFFFFF&area=true&hide_border=true&height=140&custom_title=Contribution%20History" width="100%" alt="GitHub contribution history"/>
+<img src="./assets/contribution-history.svg" width="100%" alt="GitHub contribution history with dates"/>
 
 <sub>Explore my repositories and contributions on <a href="https://github.com/Er-Devanshu">GitHub</a>.</sub>
 
