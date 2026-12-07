@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1100 300" role="img" aria-label="GitHub contribution history for the last 31 days">
+<rect width="100%" height="100%" fill="#0D1117"/>
+<style>
+.heading{font: bold 22px Arial,sans-serif;fill:#58A6FF}
+.axis{font:bold 13px Arial,sans-serif;fill:#58A6FF}
+.grid{stroke:#23364B;stroke-width:1;stroke-dasharray:3 4}
+.line{fill:none;stroke:#38BDF8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.point{fill:#FFFFFF;stroke:#FFFFFF;stroke-width:1}
+.axisline{stroke:#263445;stroke-width:1}
+</style>
+<text x="550" y="30" text-anchor="middle" class="heading">Contribution History</text>
+<line x1="65" y1="235.0" x2="1075" y2="235.0" class="grid"/>
+<text x="50" y="240.0" text-anchor="end" class="axis">0</text>
+<line x1="65" y1="190.0" x2="1075" y2="190.0" class="grid"/>
+<text x="50" y="195.0" text-anchor="end" class="axis">2</text>
+<line x1="65" y1="145.0" x2="1075" y2="145.0" class="grid"/>
+<text x="50" y="150.0" text-anchor="end" class="axis">4</text>
+<line x1="65" y1="100.0" x2="1075" y2="100.0" class="grid"/>
+<text x="50" y="105.0" text-anchor="end" class="axis">6</text>
+<line x1="65" y1="55.0" x2="1075" y2="55.0" class="grid"/>
+<text x="50" y="60.0" text-anchor="end" class="axis">8</text>
+<line x1="65" y1="235" x2="1075" y2="235" class="axisline"/>
+<polygon points="65,235 65.0,235.0 98.7,235.0 132.3,235.0 166.0,145.0 199.7,100.0 233.3,235.0 267.0,212.5 300.7,235.0 334.3,235.0 368.0,235.0 401.7,235.0 435.3,235.0 469.0,235.0 502.7,235.0 536.3,235.0 570.0,235.0 603.7,145.0 637.3,77.5 671.0,145.0 704.7,235.0 738.3,212.5 772.0,100.0 805.7,235.0 839.3,235.0 873.0,235.0 906.7,235.0 940.3,235.0 974.0,235.0 1007.7,235.0 1041.3,235.0 1075.0,145.0 1075,235" fill="#38BDF8" opacity="0.12"/>
+<polyline points="65.0,235.0 98.7,235.0 132.3,235.0 166.0,145.0 199.7,100.0 233.3,235.0 267.0,212.5 300.7,235.0 334.3,235.0 368.0,235.0 401.7,235.0 435.3,235.0 469.0,235.0 502.7,235.0 536.3,235.0 570.0,235.0 603.7,145.0 637.3,77.5 671.0,145.0 704.7,235.0 738.3,212.5 772.0,100.0 805.7,235.0 839.3,235.0 873.0,235.0 906.7,235.0 940.3,235.0 974.0,235.0 1007.7,235.0 1041.3,235.0 1075.0,145.0" class="line"/>
+<circle cx="65.0" cy="235.0" r="4.5" class="point"/>
+<circle cx="98.7" cy="235.0" r="4.5" class="point"/>
+<circle cx="132.3" cy="235.0" r="4.5" class="point"/>
+<circle cx="166.0" cy="145.0" r="4.5" class="point"/>
+<circle cx="199.7" cy="100.0" r="4.5" class="point"/>
+<circle cx="233.3" cy="235.0" r="4.5" class="point"/>
+<circle cx="267.0" cy="212.5" r="4.5" class="point"/>
+<circle cx="300.7" cy="235.0" r="4.5" class="point"/>
+<circle cx="334.3" cy="235.0" r="4.5" class="point"/>
+<circle cx="368.0" cy="235.0" r="4.5" class="point"/>
+<circle cx="401.7" cy="235.0" r="4.5" class="point"/>
+<circle cx="435.3" cy="235.0" r="4.5" class="point"/>
+<circle cx="469.0" cy="235.0" r="4.5" class="point"/>
+<circle cx="502.7" cy="235.0" r="4.5" class="point"/>
+<circle cx="536.3" cy="235.0" r="4.5" class="point"/>
+<circle cx="570.0" cy="235.0" r="4.5" class="point"/>
+<circle cx="603.7" cy="145.0" r="4.5" class="point"/>
+<circle cx="637.3" cy="77.5" r="4.5" class="point"/>
+<circle cx="671.0" cy="145.0" r="4.5" class="point"/>
+<circle cx="704.7" cy="235.0" r="4.5" class="point"/>
+<circle cx="738.3" cy="212.5" r="4.5" class="point"/>
+<circle cx="772.0" cy="100.0" r="4.5" class="point"/>
+<circle cx="805.7" cy="235.0" r="4.5" class="point"/>
+<circle cx="839.3" cy="235.0" r="4.5" class="point"/>
+<circle cx="873.0" cy="235.0" r="4.5" class="point"/>
+<circle cx="906.7" cy="235.0" r="4.5" class="point"/>
+<circle cx="940.3" cy="235.0" r="4.5" class="point"/>
+<circle cx="974.0" cy="235.0" r="4.5" class="point"/>
+<circle cx="1007.7" cy="235.0" r="4.5" class="point"/>
+<circle cx="1041.3" cy="235.0" r="4.5" class="point"/>
+<circle cx="1075.0" cy="145.0" r="4.5" class="point"/>
+<text x="65.0" y="260" text-anchor="middle" class="axis">Nov 7</text>
+<text x="199.7" y="260" text-anchor="middle" class="axis">Nov 11</text>
+<text x="334.3" y="260" text-anchor="middle" class="axis">Nov 15</text>
+<text x="469.0" y="260" text-anchor="middle" class="axis">Nov 19</text>
+<text x="603.7" y="260" text-anchor="middle" class="axis">Nov 23</text>
+<text x="738.3" y="260" text-anchor="middle" class="axis">Nov 27</text>
+<text x="873.0" y="260" text-anchor="middle" class="axis">Dec 1</text>
+<text x="1007.7" y="260" text-anchor="middle" class="axis">Dec 5</text>
+<text x="1075.0" y="260" text-anchor="middle" class="axis">Dec 7</text>
+<text x="550.0" y="290" text-anchor="middle" class="axis">Date</text>
+<text x="18" y="150.0" text-anchor="middle" class="axis" transform="rotate(-90 18 150.0)">Contributions</text>
+<text x="1075" y="30" text-anchor="end" font-family="Arial" font-size="12" fill="#8B949E">Last 31 days · 37 contributions</text>
+</svg>
