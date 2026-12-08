@@ -107,7 +107,8 @@ def make_chart(data):
 
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" '
-        f'width="100%" viewBox="0 0 {width} {height}" '
+        f'width="{width}" height="{height}" '
+        f'viewBox="0 0 {width} {height}" '
         f'role="img" aria-label="GitHub contribution history for the last 31 days">',
         '<rect width="100%" height="100%" fill="#0D1117"/>',
         '<style>',
