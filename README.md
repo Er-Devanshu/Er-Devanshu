@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=170&color=0:111827,50:172554,100:0F766E&text=Er.%20DEVANSHU%20TAYAL&fontColor=F8FAFC&fontSize=46&fontAlignY=40&desc=DATA%20%7C%20AI%20%7C%20ENGINEERING%20%7C%20COMMUNITY&descAlignY=60&descSize=14&animation=fadeIn" width="100%" alt="Devanshu Tayal"/>
@@ -184,7 +185,6 @@ I write about technology, practical implementations, architecture and lessons fr
 
 ---
 
-
 ## 📊 GitHub — Engineering in Public
 
 *Code, experiments and contributions.*
@@ -200,37 +200,51 @@ I write about technology, practical implementations, architecture and lessons fr
 
 </div>
 
-<table>
+<!-- LAYER 1: PERFORMANCE + STREAK -->
+
+<table width="100%">
 <tr>
-<td width="42%" align="center" valign="middle">
+<td width="50%" align="center" valign="middle">
 
 **🏆 PERFORMANCE & RANKING**
 
-<img src="https://github-stats-extended.vercel.app/api?username=Er-Devanshu&show_icons=true&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&icon_color=38BDF8&text_color=C9D1D9&ring_color=58A6FF&rank_icon=percentile&show=prs_merged,prs_merged_percentage&number_precision=0&card_width=390" width="100%" alt="GitHub statistics and percentile ranking"/>
+<img src="https://github-stats-extended.vercel.app/api?username=Er-Devanshu&show_icons=true&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&icon_color=38BDF8&text_color=C9D1D9&ring_color=58A6FF&rank_icon=percentile&show=prs_merged,prs_merged_percentage&number_format=long&card_width=480" width="100%" alt="GitHub statistics and percentile ranking"/>
 
 </td>
-<td width="28%" align="center" valign="middle">
-
-**💻 LANGUAGES**
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Er-Devanshu&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&hide=Jupyter%20Notebook&langs_count=5&number_precision=0&card_width=280" width="100%" alt="Programming language distribution"/>
-
-</td>
-<td width="30%" align="center" valign="middle">
+<td width="50%" align="center" valign="middle">
 
 **🔥 STREAK**
 
-<img src="https://streak-stats.demolab.com?user=Er-Devanshu&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=38BDF8&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&card_width=300&card_height=180" width="100%" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=Er-Devanshu&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=38BDF8&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&card_width=480&card_height=200" width="100%" alt="GitHub contribution streak"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- LAYER 2: LANGUAGES 20% + CONTRIBUTION HISTORY 80% -->
+
+<table width="100%" style="width:100%;table-layout:fixed;">
+<tr>
+<td width="20%" align="center" valign="middle">
+
+**💻 LANGUAGES**
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Er-Devanshu&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&hide=Jupyter%20Notebook&langs_count=5&card_width=220" width="100%" alt="Programming language distribution"/>
+
+</td>
+<td width="80%" align="center" valign="middle">
+
+**📈 CONTRIBUTION HISTORY**
+
+<img src="https://raw.githubusercontent.com/Er-Devanshu/Er-Devanshu/main/assets/contribution-history.svg" width="100%" alt="GitHub contribution history with full date labels"/>
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-
-**📈 CONTRIBUTION HISTORY**
-
-<img src="./assets/contribution-history.svg" width="100%" alt="GitHub contribution history with dates"/>
 
 <sub>Explore my repositories and contributions on <a href="https://github.com/Er-Devanshu">GitHub</a>.</sub>
 
