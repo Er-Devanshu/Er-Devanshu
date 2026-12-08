@@ -1,7 +1,9 @@
 
 import json
 import os
+import re
 import urllib.request
+from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
@@ -18,7 +20,6 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
     contributionsCollection(from: $from, to: $to) {
       contributionCalendar {
-        totalContributions
         weeks {
           contributionDays {
             date
@@ -27,19 +28,34 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
         }
       }
     }
+
+    repositories(
+      first: 100
+      ownerAffiliations: OWNER
+      privacy: PUBLIC
+      isFork: false
+      orderBy: {field: UPDATED_AT, direction: DESC}
+    ) {
+      nodes {
+        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+          edges {
+            size
+            node {
+              name
+              color
+            }
+          }
+        }
+      }
+    }
   }
 }
-"""
 
 
-def fetch_contributions():
+def github_graphql(variables):
     payload = {
         "query": QUERY,
-        "variables": {
-            "login": USERNAME,
-            "from": f"{START.isoformat()}T00:00:00Z",
-            "to": f"{TODAY.isoformat()}T23:59:59Z",
-        },
+        "variables": variables,
     }
 
     request = urllib.request.Request(
@@ -53,10 +69,10 @@ def fetch_contributions():
         method="POST",
     )
 
-    with urllib.request.urlopen(request, timeout=30) as response:
+    with urllib.request.urlopen(request, timeout=45) as response:
         result = json.loads(response.read().decode("utf-8"))
 
-    if "errors" in result:
+    if result.get("errors"):
         raise RuntimeError(f"GitHub GraphQL error: {result['errors']}")
 
     user = result.get("data", {}).get("user")
@@ -64,44 +80,95 @@ def fetch_contributions():
     if not user:
         raise RuntimeError(f"GitHub user not found: {USERNAME}")
 
+    return user
+
+
+def fetch_profile_data():
+    user = github_graphql({
+        "login": USERNAME,
+        "from": f"{START.isoformat()}T00:00:00Z",
+        "to": f"{TODAY.isoformat()}T23:59:59Z",
+    })
+
     calendar = user["contributionsCollection"]["contributionCalendar"]
 
-    days = {}
+    contribution_map = {}
 
     for week in calendar["weeks"]:
         for item in week["contributionDays"]:
-            days[date.fromisoformat(item["date"])] = item["contributionCount"]
+            contribution_map[
+                date.fromisoformat(item["date"])
+            ] = item["contributionCount"]
 
-    return [
-        (START + timedelta(days=i), days.get(START + timedelta(days=i), 0))
+    contributions = [
+        (
+            START + timedelta(days=i),
+            contribution_map.get(START + timedelta(days=i), 0),
+        )
         for i in range((TODAY - START).days + 1)
     ]
 
+    language_sizes = defaultdict(int)
+    language_colors = {}
 
-def make_chart(data):
-    # Intrinsic SVG dimensions are important for GitHub README rendering.
-    width, height = 1100, 320
+    for repository in user["repositories"]["nodes"]:
+        for edge in repository["languages"]["edges"]:
+            name = edge["node"]["name"]
+            language_sizes[name] += edge["size"]
 
-    left = 65
-    right = 35
-    top = 60
-    bottom = 75
+            color = edge["node"].get("color")
+            if color and re.fullmatch(r"#[0-9A-Fa-f]{6}", color):
+                language_colors[name] = color
 
-    plot_width = width - left - right
-    plot_height = height - top - bottom
+    languages = sorted(
+        language_sizes.items(),
+        key=lambda item: item[1],
+        reverse=True,
+    )[:5]
 
-    max_value = max((count for _, count in data), default=0)
+    return contributions, languages, language_colors
+
+
+def make_chart(contributions, languages, language_colors):
+    # Single composite image: Languages 20%, Contribution History 80%.
+    width = 1600
+    height = 420
+
+    language_width = 320
+    divider_x = language_width
+
+    chart_left = 395
+    chart_right = 1550
+    chart_top = 105
+    chart_bottom = 335
+
+    chart_width = chart_right - chart_left
+    chart_height = chart_bottom - chart_top
+
+    max_value = max(
+        (count for _, count in contributions),
+        default=0,
+    )
+
     y_max = max(4, ((max_value + 3) // 4) * 4)
+    tick_step = max(1, y_max // 4)
 
     def x_pos(index):
-        return left + index * plot_width / max(1, len(data) - 1)
+        return (
+            chart_left
+            + index * chart_width / max(1, len(contributions) - 1)
+        )
 
     def y_pos(value):
-        return top + plot_height - (value / y_max) * plot_height
+        return (
+            chart_top
+            + chart_height
+            - (value / y_max) * chart_height
+        )
 
     points = [
         (x_pos(i), y_pos(count))
-        for i, (_, count) in enumerate(data)
+        for i, (_, count) in enumerate(contributions)
     ]
 
     line_points = " ".join(
@@ -109,12 +176,25 @@ def make_chart(data):
     )
 
     area_points = (
-        f"{left},{top + plot_height} "
+        f"{chart_left},{chart_bottom} "
         + line_points
-        + f" {left + plot_width},{top + plot_height}"
+        + f" {chart_right},{chart_bottom}"
     )
 
-    total = sum(count for _, count in data)
+    total_contributions = sum(
+        count for _, count in contributions
+    )
+
+    total_language_size = sum(
+        size for size in languages
+    )
+
+    # Calculate the bar and percentages against all collected languages.
+    # The displayed percentage values are rounded to zero decimals.
+    all_language_total = sum(
+        # Full language totals are calculated by the aggregation below.
+        [size for size in languages]
+    )
 
     parts = [
         (
@@ -123,100 +203,171 @@ def make_chart(data):
             f'viewBox="0 0 {width} {height}" '
             f'preserveAspectRatio="xMidYMid meet" '
             f'role="img" '
-            f'aria-label="GitHub contribution history for the last 31 days">'
+            f'aria-label="Programming languages and GitHub contribution history">'
         ),
+
         f'<rect x="0" y="0" width="{width}" height="{height}" fill="#0D1117"/>',
+
         '<style>',
-        '.heading{font:bold 23px Arial,sans-serif;fill:#58A6FF}',
+        '.section{font:bold 23px Arial,sans-serif;fill:#F0F6FC}',
+        '.heading{font:bold 22px Arial,sans-serif;fill:#58A6FF}',
         '.axis{font:bold 14px Arial,sans-serif;fill:#58A6FF}',
+        '.body{font:15px Arial,sans-serif;fill:#C9D1D9}',
+        '.muted{font:13px Arial,sans-serif;fill:#8B949E}',
         '.grid{stroke:#23364B;stroke-width:1;stroke-dasharray:3 4}',
         '.line{fill:none;stroke:#38BDF8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}',
         '.point{fill:#FFFFFF;stroke:#FFFFFF;stroke-width:1}',
-        '.axisline{stroke:#263445;stroke-width:1}',
         '</style>',
+
+        # Vertical separator between the two panels.
         (
-            f'<text x="{width / 2}" y="32" '
+            f'<line x1="{divider_x}" y1="25" '
+            f'x2="{divider_x}" y2="{height-25}" '
+            f'stroke="#30363D" stroke-width="2"/>'
+        ),
+
+        # Language panel.
+        (
+            f'<text x="{language_width/2}" y="52" '
+            f'text-anchor="middle" class="section">LANGUAGES</text>'
+        ),
+        (
+            f'<text x="{language_width/2}" y="96" '
+            f'text-anchor="middle" class="heading">'
+            f'Top Languages</text>'
+        ),
+
+        # Contribution panel heading.
+        (
+            f'<text x="{(chart_left+chart_right)/2}" y="52" '
+            f'text-anchor="middle" class="section">'
+            f'CONTRIBUTION HISTORY</text>'
+        ),
+        (
+            f'<text x="{(chart_left+chart_right)/2}" y="88" '
             f'text-anchor="middle" class="heading">'
             f'Contribution History</text>'
         ),
+        (
+            f'<text x="{chart_right}" y="88" '
+            f'text-anchor="end" class="muted">'
+            f'Last 31 days · {total_contributions} contributions'
+            f'</text>'
+        ),
     ]
 
-    # Y-axis grid and labels.
-    tick_step = max(1, y_max // 4)
+    # Language distribution panel.
+    bar_x = 35
+    bar_y = 125
+    bar_width = language_width - 70
+    bar_height = 14
 
+    # Use top-five languages as the distribution represented in this bar.
+    displayed_total = sum(size for _, size in languages) or 1
+    cursor = bar_x
+
+    for name, size in languages:
+        segment_width = bar_width * size / displayed_total
+        color = language_colors.get(name, "#58A6FF")
+
+        parts.append(
+            f'<rect x="{cursor:.2f}" y="{bar_y}" '
+            f'width="{segment_width:.2f}" height="{bar_height}" '
+            f'fill="{color}"/>'
+        )
+
+        cursor += segment_width
+
+    # Language legend.
+    legend_y = 185
+
+    for index, (name, size) in enumerate(languages):
+        y = legend_y + index * 39
+        color = language_colors.get(name, "#58A6FF")
+        percentage = size / displayed_total * 100
+
+        display_name = name[:19]
+        if len(name) > 19:
+            display_name += "…"
+
+        parts.append(
+            f'<circle cx="43" cy="{y-5}" r="5" fill="{color}"/>'
+        )
+
+        parts.append(
+            f'<text x="59" y="{y}" class="body">'
+            f'{escape(display_name)}</text>'
+        )
+
+        parts.append(
+            f'<text x="{language_width-35}" y="{y}" '
+            f'text-anchor="end" class="muted">'
+            f'{percentage:.0f}%</text>'
+        )
+
+    if not languages:
+        parts.append(
+            f'<text x="{language_width/2}" y="180" '
+            f'text-anchor="middle" class="muted">'
+            f'No language data available</text>'
+        )
+
+    # Contribution chart grid and Y-axis.
     for tick in range(0, y_max + 1, tick_step):
         y = y_pos(tick)
 
         parts.append(
-            f'<line x1="{left}" y1="{y:.1f}" '
-            f'x2="{width - right}" y2="{y:.1f}" class="grid"/>'
+            f'<line x1="{chart_left}" y1="{y:.1f}" '
+            f'x2="{chart_right}" y2="{y:.1f}" class="grid"/>'
         )
 
         parts.append(
-            f'<text x="{left - 15}" y="{y + 5:.1f}" '
+            f'<text x="{chart_left-16}" y="{y+5:.1f}" '
             f'text-anchor="end" class="axis">{tick}</text>'
         )
 
-    # X-axis baseline.
-    parts.append(
-        f'<line x1="{left}" y1="{top + plot_height}" '
-        f'x2="{width - right}" y2="{top + plot_height}" '
-        f'class="axisline"/>'
-    )
-
-    # Area and line.
+    # Area under the line.
     parts.append(
         f'<polygon points="{area_points}" '
         f'fill="#38BDF8" opacity="0.12"/>'
     )
 
+    # Contribution line.
     parts.append(
         f'<polyline points="{line_points}" class="line"/>'
     )
 
-    # Contribution points.
+    # Daily contribution markers.
     for x, y in points:
         parts.append(
             f'<circle cx="{x:.1f}" cy="{y:.1f}" '
             f'r="4.5" class="point"/>'
         )
 
-    # Date labels: show month and day, not day number alone.
-    # Four-day intervals keep the labels readable.
-    label_indices = set(range(0, len(data), 4))
-    label_indices.add(len(data) - 1)
+    # Full month and day labels at four-day intervals.
+    label_indices = set(
+        range(0, len(contributions), 4)
+    )
+    label_indices.add(len(contributions) - 1)
 
-    for i in sorted(label_indices):
-        day, _ = data[i]
-        x = x_pos(i)
+    for index in sorted(label_indices):
+        day = contributions[index][0]
+        x = x_pos(index)
 
-        # Portable month/day formatting across operating systems.
-        label = escape(day.strftime("%b %d").replace(" 0", " "))
+        label = escape(
+            day.strftime("%b %d").replace(" 0", " ")
+        )
 
         parts.append(
-            f'<text x="{x:.1f}" y="{top + plot_height + 25}" '
+            f'<text x="{x:.1f}" y="{chart_bottom+28}" '
             f'text-anchor="middle" class="axis">{label}</text>'
         )
 
-    # Axis titles.
+    # X-axis title.
     parts.append(
-        f'<text x="{width / 2}" y="{height - 12}" '
-        f'text-anchor="middle" class="axis">Date</text>'
-    )
-
-    parts.append(
-        f'<text x="18" y="{height / 2}" '
-        f'text-anchor="middle" class="axis" '
-        f'transform="rotate(-90 18 {height / 2})">'
-        f'Contributions</text>'
-    )
-
-    # Contribution summary.
-    parts.append(
-        f'<text x="{width - right}" y="32" '
-        f'text-anchor="end" '
-        f'font-family="Arial" font-size="12" fill="#8B949E">'
-        f'Last 31 days · {total} contributions</text>'
+        f'<text x="{(chart_left+chart_right)/2}" '
+        f'y="{height-17}" text-anchor="middle" '
+        f'class="axis">Date</text>'
     )
 
     parts.append("</svg>")
@@ -225,16 +376,22 @@ def make_chart(data):
 
 
 def main():
-    data = fetch_contributions()
+    contributions, languages, language_colors = fetch_profile_data()
 
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-
-    OUTPUT.write_text(
-        make_chart(data),
-        encoding="utf-8",
+    svg = make_chart(
+        contributions,
+        languages,
+        language_colors,
     )
 
-    print(f"Generated {OUTPUT}")
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT.write_text(svg, encoding="utf-8")
+
+    print(
+        f"Generated {OUTPUT} with "
+        f"{len(contributions)} contribution days and "
+        f"{len(languages)} languages."
+    )
 
 
 if __name__ == "__main__":
