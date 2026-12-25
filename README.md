@@ -143,5 +143,5 @@ Tell me what you're working on, what data and tools you have, and what needs to 
 <!-- /live -->
 
 <!-- live:updated -->
-<sub>This page rebuilds itself. Last refreshed on 25 Dec 2026.</sub>
+<sub>Last refreshed on 25 Dec 2026.</sub>
 <!-- /live -->
