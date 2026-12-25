@@ -92,7 +92,7 @@ Workforce planning relied on manual forecasts that missed demand swings.<br><b>N
 | Article | Published |
 | --- | --- |
 | [Jev Explained: A New Approach to AI That Goes Beyond Text Generation](https://medium.com/@Er.Devanshu/jev-explained-a-new-approach-to-ai-that-goes-beyond-text-generation-f476b540165a) | 23&nbsp;Oct&nbsp;2026 |
-| [Baidu Just Open-Sourced an OCR Model That Can Parse Dozens of Pages in One Shot — Here's What Makes…](https://medium.com/@Er.Devanshu/baidu-just-open-sourced-an-ocr-model-that-can-parse-dozens-of-pages-in-one-shot-heres-what-makes-cadbd77d7871) | 6&nbsp;Jul&nbsp;2026 |
+| [Baidu Just Open-Sourced an OCR Model That Can Parse Dozens of Pages in One Shot — Here’s What Makes…](https://medium.com/@Er.Devanshu/baidu-just-open-sourced-an-ocr-model-that-can-parse-dozens-of-pages-in-one-shot-heres-what-makes-cadbd77d7871) | 6&nbsp;Jul&nbsp;2026 |
 | [Tableau Next: A Deep, Practical Guide to the Future of Analytics and Decision Intelligence](https://medium.com/@Er.Devanshu/tableau-next-a-deep-practical-guide-to-the-future-of-analytics-and-decision-intelligence-fcda12488c0c) | 19&nbsp;Dec&nbsp;2025 |
 | [Google Antigravity: The Agent-First AI IDE Explained](https://medium.com/@Er.Devanshu/google-antigravity-the-agent-first-ai-ide-explained-ff6a83663f4f) | 19&nbsp;Nov&nbsp;2025 |
 <!-- /live -->
