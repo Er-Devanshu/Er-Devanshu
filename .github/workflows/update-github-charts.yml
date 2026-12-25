@@ -32,6 +32,9 @@ jobs:
         with:
           python-version: "3.12"
  
+      - name: Install the font tool
+        run: pip install fonttools==4.60.1 brotli==1.1.0
+ 
       - name: Rebuild images and README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
