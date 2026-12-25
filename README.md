@@ -223,26 +223,9 @@ I write about technology, practical implementations, architecture and lessons fr
 
 <br/>
 
-<!-- LAYER 2: LANGUAGES 20% + CONTRIBUTION HISTORY 80% -->
+<!-- LAYER 2: LANGUAGES + CONTRIBUTION HISTORY (one image, refreshed daily by GitHub Actions) -->
 
-<table width="100%" style="width:100%;table-layout:fixed;">
-<tr>
-<td width="20%" align="center" valign="middle">
-
-**💻 LANGUAGES**
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Er-Devanshu&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&hide=Jupyter%20Notebook&langs_count=5&card_width=220" width="100%" alt="Programming language distribution"/>
-
-</td>
-<td width="80%" align="center" valign="middle">
-
-**📈 CONTRIBUTION HISTORY**
-
-<img src="https://raw.githubusercontent.com/Er-Devanshu/Er-Devanshu/main/assets/contribution-history.svg" width="100%" alt="GitHub contribution history with full date labels"/>
-
-</td>
-</tr>
-</table>
+<img src="https://raw.githubusercontent.com/Er-Devanshu/Er-Devanshu/main/assets/contribution-history.svg" width="100%" alt="Top programming languages and GitHub contribution history for the last 31 days"/>
 
 <div align="center">
 

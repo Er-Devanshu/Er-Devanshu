@@ -12,6 +12,9 @@ USERNAME = "Er-Devanshu"
 TOKEN = os.environ["GITHUB_TOKEN"]
 OUTPUT = Path("assets/contribution-history.svg")
 
+# Notebook file sizes include saved outputs, which would swamp the real code.
+HIDDEN_LANGUAGES = {"Jupyter Notebook"}
+
 TODAY = datetime.now(timezone.utc).date()
 START = TODAY - timedelta(days=30)
 
@@ -50,6 +53,7 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
     }
   }
 }
+"""
 
 
 def github_graphql(variables):
@@ -114,6 +118,10 @@ def fetch_profile_data():
     for repository in user["repositories"]["nodes"]:
         for edge in repository["languages"]["edges"]:
             name = edge["node"]["name"]
+
+            if name in HIDDEN_LANGUAGES:
+                continue
+
             language_sizes[name] += edge["size"]
 
             color = edge["node"].get("color")
@@ -183,17 +191,6 @@ def make_chart(contributions, languages, language_colors):
 
     total_contributions = sum(
         count for _, count in contributions
-    )
-
-    total_language_size = sum(
-        size for size in languages
-    )
-
-    # Calculate the bar and percentages against all collected languages.
-    # The displayed percentage values are rounded to zero decimals.
-    all_language_total = sum(
-        # Full language totals are calculated by the aggregation below.
-        [size for size in languages]
     )
 
     parts = [
