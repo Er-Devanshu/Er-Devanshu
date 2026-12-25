@@ -1,49 +1,55 @@
-
-name: Update GitHub Profile Charts
-
+name: Update GitHub Profile
+ 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "15 0 * * *"
+    - cron: "17 */6 * * *"
   push:
     branches:
       - main
     paths:
       - ".github/scripts/generate_github_charts.py"
       - ".github/workflows/update-github-charts.yml"
-
+ 
 permissions:
   contents: write
-
+ 
+concurrency:
+  group: update-profile
+ 
 jobs:
-  update-charts:
+  update-profile:
     runs-on: ubuntu-latest
-
+ 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
-
+        with:
+          ref: main
+ 
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-
-      - name: Generate contribution chart
+ 
+      - name: Rebuild images and README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/scripts/generate_github_charts.py
-
-      - name: Commit updated chart
+ 
+      - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add assets/contribution-history.svg
-
+ 
+          git add README.md assets
+ 
           if git diff --cached --quiet; then
-            echo "No chart changes to commit."
+            echo "Nothing changed."
             exit 0
           fi
-
-          git commit -m "chore: update GitHub contribution chart"
+ 
+          git commit -m "chore: refresh profile"
+          git pull --rebase
           git push
+ 

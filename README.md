@@ -1,91 +1,137 @@
-<a href="https://www.devanshutayal.com/"><img src="assets/hero.svg" width="100%" alt="Devanshu Tayal, Senior Tech Lead, Data and AI"/></a>
+<a href="https://www.devanshutayal.com/"><img src="assets/hero.svg" width="100%" alt="Devanshu Tayal, Data and AI"/></a>
 
 <p align="center">
-<a href="https://www.devanshutayal.com/"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/er-devanshut/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"/></a>
-<a href="https://medium.com/@Er.Devanshu"><img src="assets/btn-medium.svg" height="40" alt="Medium"/></a>
-<a href="https://public.tableau.com/app/profile/devanshu.tayal/"><img src="assets/btn-tableau.svg" height="40" alt="Tableau Public"/></a>
-<a href="mailto:tayaldevanshu0502@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email"/></a>
+<a href="https://www.devanshutayal.com/"><img src="assets/btn-portfolio.svg" height="42" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/er-devanshut/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"/></a>
+<a href="https://medium.com/@Er.Devanshu"><img src="assets/btn-medium.svg" height="42" alt="Medium"/></a>
+<a href="https://public.tableau.com/app/profile/devanshu.tayal/"><img src="assets/btn-tableau.svg" height="42" alt="Tableau Public"/></a>
+<a href="mailto:tayaldevanshu0502@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email"/></a>
 </p>
 
-I build Microsoft Fabric platforms, dashboards and AI agents for business teams, and lead the team that ships them at **Aegis Soft Tech** in Ahmedabad. I also teach at **BITS Pilani** and run six data and AI communities across India.
+<!-- live:intro -->
+**Senior Tech Lead – Data & AI** at **Aegis Soft Tech**, Ahmedabad. I build Microsoft Fabric platforms, dashboards and AI agents for business teams, and lead the team that ships them.
+<!-- /live -->
+
+<img src="assets/skills.svg" width="100%" alt="Skills across AI, machine learning, data engineering and business intelligence"/>
 
 ## Results from client work
 
-<img src="assets/results.svg" width="100%" alt="$200K saved a year with real-time app monitoring. 600+ hours saved a month with one Fabric data platform. 50% less manual reporting with secured finance dashboards. 23% lower fraud rate with fraud detection models."/>
+<img src="assets/results.svg" width="100%" alt="Results from client projects"/>
 
 ## Projects
 
+<!-- live:projects -->
 <table>
 <tr>
-<td width="46%"><a href="https://github.com/Er-Devanshu/datapilot-ai-analyst"><img src="assets/datapilot.svg" width="100%" alt="DataPilot turns a question into checked SQL, analysis and an answer with evidence"/></a></td>
+<td width="46%"><a href="https://github.com/Er-Devanshu/datapilot-ai-analyst"><img src="assets/project-datapilot.svg" width="100%" alt="DataPilot"/></a></td>
 <td width="54%">
 
 ### [DataPilot](https://github.com/Er-Devanshu/datapilot-ai-analyst)
 
-An AI data analyst that runs on your own machine. Ask in plain language, and it writes validated SQL, runs the analysis and backs each claim with evidence.
+An AI data analyst that runs on your own machine. Ask in plain language, and it writes validated SQL, runs the analysis and backs each claim with evidence. The code is public.
 
 `Python` `LangGraph` `DuckDB` `Apple MLX`
 
 </td>
 </tr>
 <tr>
-<td><a href="https://github.com/Er-Devanshu/awsug-india-aiml-web"><img src="assets/awsug-website.jpg" width="100%" alt="AWS User Group India AI/ML website"/></a></td>
-<td>
+<td width="46%"><a href="https://www.devanshutayal.com/projects"><img src="assets/project-latency.svg" width="100%" alt="Real-time monitoring for mission-critical apps"/></a></td>
+<td width="54%">
 
-### [AWS User Group India AI/ML website](https://github.com/Er-Devanshu/awsug-india-aiml-web)
+### [Real-time monitoring for mission-critical apps](https://www.devanshutayal.com/projects)
 
-The site for a community of more than 3,000 members. Events and member counts refresh from Meetup once a day.
+Latency problems in critical enterprise applications were found late, after users felt them.<br><b>Now:</b> $200K saved a year, with issues resolved 80% faster.
 
-`Next.js` `React` `TypeScript` `Tailwind CSS`
+`Microsoft Fabric` `Real-time` `Anomaly detection`
+
+</td>
+</tr>
+<tr>
+<td width="46%"><a href="https://www.devanshutayal.com/projects"><img src="assets/project-merge.svg" width="100%" alt="One data platform from two client environments"/></a></td>
+<td width="54%">
+
+### [One data platform from two client environments](https://www.devanshutayal.com/projects)
+
+A client's data lived in two separate environments, so every report meant stitching them together by hand.<br><b>Now:</b> 600+ hours of manual work saved a month.
+
+`Microsoft Fabric` `Data engineering` `Fabric Data Agent`
+
+</td>
+</tr>
+<tr>
+<td width="46%"><a href="https://www.devanshutayal.com/projects"><img src="assets/project-forecast.svg" width="100%" alt="Workforce forecasting in production"/></a></td>
+<td width="54%">
+
+### [Workforce forecasting in production](https://www.devanshutayal.com/projects)
+
+Workforce planning relied on manual forecasts that missed demand swings.<br><b>Now:</b> 20% more accurate workforce forecasts.
+
+`PyTorch` `Greykite` `Microsoft Fabric`
 
 </td>
 </tr>
 </table>
+<!-- /live -->
 
-## What I work with
+<sub>Client code is private, so those projects link to my portfolio. The drawings are illustrations, not client data.</sub>
 
-| Area | Tools |
-|---|---|
-| **Data platforms** | Microsoft Fabric, Databricks, Apache Spark, PySpark, SQL |
-| **Business intelligence** | Power BI, Tableau, DAX, semantic modelling |
-| **Machine learning** | Python, scikit-learn, TensorFlow, forecasting, NLP |
-| **Generative AI** | LLMs, RAG, AI agents, multi-agent workflows |
-| **Cloud** | AWS, Microsoft Azure, Google Cloud |
+## My year on GitHub
+
+<img src="assets/year.svg" width="100%" alt="GitHub contributions in the last year and top languages"/>
+
+<!-- live:repos -->
+| Repository | Language | Last updated |
+| --- | --- | --- |
+| [devanshu-portfolio](https://github.com/Er-Devanshu/devanshu-portfolio) | JavaScript | 15 Dec 2026 |
+| [datapilot-ai-analyst](https://github.com/Er-Devanshu/datapilot-ai-analyst) | Python | 28 Nov 2026 |
+<!-- /live -->
+
+## Latest articles
+
+<!-- live:articles -->
+| Article | Published |
+| --- | --- |
+| [Jev Explained: A New Approach to AI That Goes Beyond Text Generation](https://medium.com/@Er.Devanshu/jev-explained-a-new-approach-to-ai-that-goes-beyond-text-generation-f476b540165a) | 23&nbsp;Oct&nbsp;2026 |
+| [Baidu Just Open-Sourced an OCR Model That Can Parse Dozens of Pages in One Shot — Here's What Makes…](https://medium.com/@Er.Devanshu/baidu-just-open-sourced-an-ocr-model-that-can-parse-dozens-of-pages-in-one-shot-heres-what-makes-cadbd77d7871) | 6&nbsp;Jul&nbsp;2026 |
+| [Tableau Next: A Deep, Practical Guide to the Future of Analytics and Decision Intelligence](https://medium.com/@Er.Devanshu/tableau-next-a-deep-practical-guide-to-the-future-of-analytics-and-decision-intelligence-fcda12488c0c) | 19&nbsp;Dec&nbsp;2025 |
+| [Google Antigravity: The Agent-First AI IDE Explained](https://medium.com/@Er.Devanshu/google-antigravity-the-agent-first-ai-ide-explained-ff6a83663f4f) | 19&nbsp;Nov&nbsp;2025 |
+<!-- /live -->
 
 ## Communities I lead
 
-<table>
-<tr>
-<td width="33%"><a href="https://www.meetup.com/awsaimlindia/"><img src="assets/community-aws-user-group-india-aiml.jpg" width="100%" alt="AWS User Group India AI/ML"/></a></td>
-<td width="33%"><a href="https://community.fabric.microsoft.com/group/IndiaMicrosftFabricUserGroup"><img src="assets/community-india-modern-data-ai-community.jpg" width="100%" alt="India Modern Data and AI Community"/></a></td>
-<td width="33%"><a href="https://www.linkedin.com/company/ibm-ai-data-community-india/"><img src="assets/community-ibm-ai-data-community-india.jpg" width="100%" alt="IBM AI and Data Community India"/></a></td>
-</tr>
-<tr>
-<td><a href="https://usergroups.databricks.com/gujarat-databricks-user-group/"><img src="assets/community-gujarat-databricks-user-group.jpg" width="100%" alt="Gujarat Databricks User Group"/></a></td>
-<td><a href="https://usergroups.tableau.com/gujarat-tableau-user-group/"><img src="assets/community-gujarat-tableau-user-group.jpg" width="100%" alt="Gujarat Tableau User Group"/></a></td>
-<td><a href="https://usergroups.tableau.com/india-ai-tableau-user-group/"><img src="assets/community-india-ai-tableau-user-group.jpg" width="100%" alt="India AI + Tableau User Group"/></a></td>
-</tr>
-</table>
+<!-- live:communities -->
+| Community | What we do |
+| --- | --- |
+| [Gujarat Tableau User Group](https://usergroups.tableau.com/gujarat-tableau-user-group/) | Monthly meetups and hands-on Tableau workshops for analysts across Gujarat. |
+| [Gujarat Databricks User Group](https://usergroups.databricks.com/gujarat-databricks-user-group/) | Meetups, hands-on sessions and live project showcases on Databricks, Lakehouse, Delta Lake and AI for data teams across Gujarat. |
+| [India AI + Tableau User Group](https://usergroups.tableau.com/india-ai-tableau-user-group/) | Virtual and regional meetups on using AI with Tableau, with hands-on workshops for analysts at every level. |
+| [AWS User Group India AI/ML](https://www.meetup.com/awsaimlindia/) | Talks, deep dives and hands-on workshops on AI, ML, GenAI and MLOps on AWS for builders across India. |
+| [IBM AI & Data Community India](https://www.linkedin.com/company/ibm-ai-data-community-india/) | Talks, workshops, hackathons and meetups on AI, agentic AI, data engineering and IBM watsonx. |
+| [India Modern Data & AI Community](https://community.fabric.microsoft.com/group/IndiaMicrosftFabricUserGroup) | India's national Microsoft Fabric user group: live demos and practical sessions on Fabric, Power BI, Lakehouse and data engineering. |
+<!-- /live -->
 
 ## Recognition and certifications
 
-**Tableau Ambassador**, 2025 and 2026<br>
-**Guest Faculty**, BITS Pilani<br>
-**M.Tech in Data Science & Engineering**, BITS Pilani
+<!-- live:recognition -->
+**Tableau Ambassador**, Tableau, 2025 & 2026<br>
+**Guest Faculty**, BITS Pilani, Jan 2026 – Present<br>
+**Technical Book Reviewer**, Packt Publishing, Aug 2021 – Dec 2025
+<!-- /live -->
 
+<!-- live:certifications -->
 | Certification | Issuer |
-|---|---|
+| --- | --- |
 | Fabric Analytics Engineer Associate (DP-600) | Microsoft |
 | Fabric Data Engineer Associate (DP-700) | Microsoft |
 | SQL AI Developer Associate (DP-800) | Microsoft |
 | Agentforce Specialist | Salesforce |
-| AWS Certified AI Practitioner | AWS |
-
-## GitHub activity
-
-<img src="assets/contribution-history.svg" width="100%" alt="Top languages and contributions in the last 31 days"/>
+| AWS Certified AI Practitioner | Amazon Web Services |
+<!-- /live -->
 
 ## Let's talk
 
 Working on a data platform, an AI project or a community event? [Email me](mailto:tayaldevanshu0502@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/er-devanshut/).
+
+<!-- live:updated -->
+<sub>This page rebuilds itself. Last refreshed on 25 Dec 2026.</sub>
+<!-- /live -->
