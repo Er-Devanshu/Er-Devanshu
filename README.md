@@ -1,255 +1,91 @@
+<a href="https://www.devanshutayal.com/"><img src="assets/hero.svg" width="100%" alt="Devanshu Tayal, Senior Tech Lead, Data and AI"/></a>
 
-<div align="center">
+<p align="center">
+<a href="https://www.devanshutayal.com/"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/er-devanshut/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"/></a>
+<a href="https://medium.com/@Er.Devanshu"><img src="assets/btn-medium.svg" height="40" alt="Medium"/></a>
+<a href="https://public.tableau.com/app/profile/devanshu.tayal/"><img src="assets/btn-tableau.svg" height="40" alt="Tableau Public"/></a>
+<a href="mailto:tayaldevanshu0502@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email"/></a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=170&color=0:111827,50:172554,100:0F766E&text=Er.%20DEVANSHU%20TAYAL&fontColor=F8FAFC&fontSize=46&fontAlignY=40&desc=DATA%20%7C%20AI%20%7C%20ENGINEERING%20%7C%20COMMUNITY&descAlignY=60&descSize=14&animation=fadeIn" width="100%" alt="Devanshu Tayal"/>
+I build Microsoft Fabric platforms, dashboards and AI agents for business teams, and lead the team that ships them at **Aegis Soft Tech** in Ahmedabad. I also teach at **BITS Pilani** and run six data and AI communities across India.
 
-# Building what comes next.
+## Results from client work
 
-### Data Engineering · Artificial Intelligence · Technology Leadership
+<img src="assets/results.svg" width="100%" alt="$200K saved a year with real-time app monitoring. 600+ hours saved a month with one Fabric data platform. 50% less manual reporting with secured finance dashboards. 23% lower fraud rate with fraud detection models."/>
 
-I design data platforms, explore intelligent systems and build communities that move technology forward.
-
-<a href="https://www.linkedin.com/in/er-devanshut/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://www.devanshutayal.com/"><img src="https://img.shields.io/badge/Portfolio-Explore-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:Tayaldevanshu0502@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/Er-Devanshu"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Designing+modern+data+platforms;Engineering+intelligent+solutions;Exploring+Generative+%26+Agentic+AI;Building+technology+communities" alt="Areas of work"/>
-
-</div>
-
----
-
-## 👨‍💻 Behind the Code
-
-**Data is where I started. Engineering is how I think. AI is what I'm exploring next.**
-
-I'm **Devanshu Tayal**, a technology professional who enjoys solving complex problems, building things that scale, and bringing people together around technology.
-
-With around **8 years of industry experience** and an **M.Tech in Data Science & Engineering from BITS Pilani**, I've worked across Data Engineering, Business Intelligence, Data Science and Artificial Intelligence.
-
-Currently, I'm **Senior Tech Lead – Data & AI at Aegis Soft Tech Pvt. Ltd.**, leading technology strategy, solution architecture and engineering initiatives across the Data and AI ecosystem.
-
-Beyond engineering, I build technology communities, speak at events, conduct workshops and teach at BITS Pilani.
-
-| What drives me | What it means |
-|---|---|
-| 🏗️ **BUILD** | Architecting modern data platforms, intelligent applications and scalable solutions |
-| 🧠 **EXPLORE** | Generative AI, Agentic AI, Machine Learning and cloud technologies |
-| ✍️ **SHARE** | Writing, teaching, technical sessions and practical knowledge sharing |
-| 🌍 **CONNECT** | Bringing engineers, students and technology leaders together |
-
-<sub>M.Tech in Data Science & Engineering · BITS Pilani · Ahmedabad, India</sub>
-
----
-
-## ⚡ The Technology Stack
-
-I look at technologies as connected building blocks for solving engineering and business problems.
+## Projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="46%"><a href="https://github.com/Er-Devanshu/datapilot-ai-analyst"><img src="assets/datapilot.svg" width="100%" alt="DataPilot turns a question into checked SQL, analysis and an answer with evidence"/></a></td>
+<td width="54%">
 
-**Data Engineering**
+### [DataPilot](https://github.com/Er-Devanshu/datapilot-ai-analyst)
 
-<sub>BUILDING MODERN DATA PLATFORMS</sub>
+An AI data analyst that runs on your own machine. Ask in plain language, and it writes validated SQL, runs the analysis and backs each claim with evidence.
 
-<img src="https://img.shields.io/badge/Microsoft_Fabric-742774?style=flat-square&logo=microsoftfabric&logoColor=white"/>
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/PySpark-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
-
-`Lakehouse` · `ETL/ELT` · `Data Pipelines` · `Data Modelling` · `Integration`
-
-</td>
-<td width="50%" valign="top">
-
-**Business Intelligence**
-
-<sub>TURNING DATA INTO DECISIONS</sub>
-
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/DAX-3670A0?style=flat-square"/>
-
-`Semantic Modelling` · `DAX` · `Visualisation` · `Enterprise Reporting` · `Performance Optimisation`
+`Python` `LangGraph` `DuckDB` `Apple MLX`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td><a href="https://github.com/Er-Devanshu/awsug-india-aiml-web"><img src="assets/awsug-website.jpg" width="100%" alt="AWS User Group India AI/ML website"/></a></td>
+<td>
 
-**Data Science & ML**
+### [AWS User Group India AI/ML website](https://github.com/Er-Devanshu/awsug-india-aiml-web)
 
-<sub>BUILDING PREDICTIVE SOLUTIONS</sub>
+The site for a community of more than 3,000 members. Events and member counts refresh from Meetup once a day.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-
-`Machine Learning` · `Deep Learning` · `NLP` · `Predictive Analytics` · `Model Evaluation`
-
-</td>
-<td width="50%" valign="top">
-
-**Generative & Agentic AI**
-
-<sub>EXPLORING INTELLIGENT APPLICATIONS</sub>
-
-<img src="https://img.shields.io/badge/GenAI-412991?style=flat-square"/>
-<img src="https://img.shields.io/badge/LLMs-412991?style=flat-square"/>
-<img src="https://img.shields.io/badge/RAG-412991?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI_Agents-412991?style=flat-square"/>
-<img src="https://img.shields.io/badge/Multi--Agent-412991?style=flat-square"/>
-
-`RAG` · `Prompt Engineering` · `Agent Orchestration` · `Multi-Agent Workflows`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-**Cloud & Solution Architecture**
-
-<sub>DESIGNING FOR SCALE, RELIABILITY AND REAL-WORLD DELIVERY</sub>
-
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
-
-`Cloud Architecture` · `Data Architecture` · `Lakehouse Architecture` · `Enterprise Solutions`
+`Next.js` `React` `TypeScript` `Tailwind CSS`
 
 </td>
 </tr>
 </table>
 
-### 🧩 What I Like Building
+## What I work with
 
-| Domain | Areas of Exploration |
+| Area | Tools |
 |---|---|
-| **Modern Data Platforms** | Enterprise lakehouses, ingestion frameworks, transformation pipelines |
-| **Analytics Products** | Business intelligence, semantic models, self-service analytics |
-| **Machine Learning** | Predictive models, classification, intelligent data applications |
-| **AI Applications** | RAG systems, LLM-powered applications, AI agents and orchestration |
-| **Cloud Solutions** | Scalable architecture, cloud-native data and analytics ecosystems |
+| **Data platforms** | Microsoft Fabric, Databricks, Apache Spark, PySpark, SQL |
+| **Business intelligence** | Power BI, Tableau, DAX, semantic modelling |
+| **Machine learning** | Python, scikit-learn, TensorFlow, forecasting, NLP |
+| **Generative AI** | LLMs, RAG, AI agents, multi-agent workflows |
+| **Cloud** | AWS, Microsoft Azure, Google Cloud |
 
----
-
-## 🏅 Certifications & Professional Learning
+## Communities I lead
 
 <table>
-<tr><td width="75%"><strong>Microsoft Certified: Fabric Analytics Engineer Associate</strong></td><td align="center">DP-600</td></tr>
-<tr><td><strong>Microsoft Certified: Fabric Data Engineer Associate</strong></td><td align="center">DP-700</td></tr>
-<tr><td><strong>Microsoft Certified: SQL AI Developer Associate</strong></td><td align="center">DP-800</td></tr>
-<tr><td><strong>Salesforce Certified Agentforce Specialist</strong></td><td align="center">Salesforce</td></tr>
-<tr><td><strong>AWS Certified AI Practitioner</strong></td><td align="center">AWS</td></tr>
-</table>
-
----
-
-## 🌍 Community, Leadership & Recognition
-
-**Technology becomes more powerful when knowledge is shared.**
-
-I actively build technology communities, bringing together professionals, students, speakers and enthusiasts to learn, collaborate and grow.
-
-| Community | Technology Focus |
-|---|---|
-| AWS User Group India AI ML | AWS, AI & Machine Learning |
-| Gujarat Tableau User Group | Tableau & Data Visualisation |
-| India AI + Tableau User Group | AI & Analytics |
-| Databricks Gujarat User Group | Data Engineering & Lakehouse |
-| IBM AI & Data Community India | Enterprise AI & Data |
-| India Modern Data & AI Community | Microsoft Fabric & Modern Data |
-
-My community work includes organising meetups, community days and hands-on workshops, bringing industry speakers together, creating learning opportunities and encouraging collaboration across technology ecosystems.
-
-**Recognition & Teaching**
-
-- 🏅 **Tableau Ambassador — 2025 & 2026**
-- 🎓 **Guest Faculty — BITS Pilani**, Work Integrated Learning Programmes
-- 🎤 Technical speaker and workshop facilitator
-- 🤝 Community mentor and technology advocate
-
----
-
-## ✍️ Writing, Learning & Knowledge Sharing
-
-I write about technology, practical implementations, architecture and lessons from working across the Data and AI ecosystem.
-
-<a href="https://medium.com/@Er.Devanshu"><img src="https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-<a href="https://public.tableau.com/app/profile/devanshu.tayal/"><img src="https://img.shields.io/badge/Tableau_Public-Visualisations-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau Public"/></a>
-<a href="https://www.cloudskillsboost.google/public_profiles/f219932c-3a71-4364-b2a3-e65c2d89e4f6/"><img src="https://img.shields.io/badge/Google_Cloud-Skills-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Skills"/></a>
-
----
-
-## 📊 GitHub — Engineering in Public
-
-*Code, experiments and contributions.*
-
-<div align="center">
-
-<a href="https://github.com/Er-Devanshu">
-<img src="https://img.shields.io/github/followers/Er-Devanshu?label=FOLLOWERS&style=for-the-badge&logo=github&color=238636" alt="GitHub followers"/>
-</a>
-<a href="https://github.com/Er-Devanshu?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
-</a>
-
-</div>
-
-<!-- LAYER 1: PERFORMANCE + STREAK -->
-
-<table width="100%">
 <tr>
-<td width="50%" align="center" valign="middle">
-
-**🏆 PERFORMANCE & RANKING**
-
-<img src="https://github-stats-extended.vercel.app/api?username=Er-Devanshu&show_icons=true&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&icon_color=38BDF8&text_color=C9D1D9&ring_color=58A6FF&rank_icon=percentile&show=prs_merged,prs_merged_percentage&number_format=long&card_width=480" width="100%" alt="GitHub statistics and percentile ranking"/>
-
-</td>
-<td width="50%" align="center" valign="middle">
-
-**🔥 STREAK**
-
-<img src="https://streak-stats.demolab.com?user=Er-Devanshu&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=38BDF8&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&card_width=480&card_height=200" width="100%" alt="GitHub contribution streak"/>
-
-</td>
+<td width="33%"><a href="https://www.meetup.com/awsaimlindia/"><img src="assets/community-aws-user-group-india-aiml.jpg" width="100%" alt="AWS User Group India AI/ML"/></a></td>
+<td width="33%"><a href="https://community.fabric.microsoft.com/group/IndiaMicrosftFabricUserGroup"><img src="assets/community-india-modern-data-ai-community.jpg" width="100%" alt="India Modern Data and AI Community"/></a></td>
+<td width="33%"><a href="https://www.linkedin.com/company/ibm-ai-data-community-india/"><img src="assets/community-ibm-ai-data-community-india.jpg" width="100%" alt="IBM AI and Data Community India"/></a></td>
+</tr>
+<tr>
+<td><a href="https://usergroups.databricks.com/gujarat-databricks-user-group/"><img src="assets/community-gujarat-databricks-user-group.jpg" width="100%" alt="Gujarat Databricks User Group"/></a></td>
+<td><a href="https://usergroups.tableau.com/gujarat-tableau-user-group/"><img src="assets/community-gujarat-tableau-user-group.jpg" width="100%" alt="Gujarat Tableau User Group"/></a></td>
+<td><a href="https://usergroups.tableau.com/india-ai-tableau-user-group/"><img src="assets/community-india-ai-tableau-user-group.jpg" width="100%" alt="India AI + Tableau User Group"/></a></td>
 </tr>
 </table>
 
-<br/>
+## Recognition and certifications
 
-<!-- LAYER 2: LANGUAGES + CONTRIBUTION HISTORY (one image, refreshed daily by GitHub Actions) -->
+**Tableau Ambassador**, 2025 and 2026<br>
+**Guest Faculty**, BITS Pilani<br>
+**M.Tech in Data Science & Engineering**, BITS Pilani
 
-<img src="https://raw.githubusercontent.com/Er-Devanshu/Er-Devanshu/main/assets/contribution-history.svg" width="100%" alt="Top programming languages and GitHub contribution history for the last 31 days"/>
+| Certification | Issuer |
+|---|---|
+| Fabric Analytics Engineer Associate (DP-600) | Microsoft |
+| Fabric Data Engineer Associate (DP-700) | Microsoft |
+| SQL AI Developer Associate (DP-800) | Microsoft |
+| Agentforce Specialist | Salesforce |
+| AWS Certified AI Practitioner | AWS |
 
-<div align="center">
+## GitHub activity
 
-<sub>Explore my repositories and contributions on <a href="https://github.com/Er-Devanshu">GitHub</a>.</sub>
+<img src="assets/contribution-history.svg" width="100%" alt="Top languages and contributions in the last 31 days"/>
 
-</div>
+## Let's talk
 
----
-
-## 🤝 Let's Connect
-
-Have an interesting idea, a technical challenge, a speaking opportunity or want to exchange thoughts about Data and AI? Let's connect.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/er-devanshut/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://www.devanshutayal.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:Tayaldevanshu0502@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/Er-Devanshu"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-
-<br/><br/>
-
-### Data. Engineering. AI. Community.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:172554&height=75&section=footer" width="100%" alt="Footer"/>
-
-</div>
+Working on a data platform, an AI project or a community event? [Email me](mailto:tayaldevanshu0502@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/er-devanshut/).
