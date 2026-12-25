@@ -135,3 +135,13 @@ I'm certified in Microsoft DP-600, DP-700, DP-800, Salesforce Agentforce and AWS
 <!-- /live -->
 
 <!-- live:contact -->
+<p align="center">
+<a href="mailto:tayaldevanshu0502@gmail.com"><img src="assets/contact.svg" width="98%" alt="Got a data problem? Email Devanshu Tayal"/></a>
+</p>
+
+Tell me what you're working on, what data and tools you have, and what needs to change. Write to [tayaldevanshu0502@gmail.com](mailto:tayaldevanshu0502@gmail.com).
+<!-- /live -->
+
+<!-- live:updated -->
+<sub>This page rebuilds itself. Last refreshed on 25 Dec 2026.</sub>
+<!-- /live -->
