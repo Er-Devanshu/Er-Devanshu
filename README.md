@@ -27,5 +27,5 @@ Client names stay private. The drawings are illustrations, not client data.
 </details>
 
 <!-- live:updated -->
-<sub>Last refreshed on 26 Dec 2026.</sub>
+<sub>Last refreshed on 27 Dec 2026.</sub>
 <!-- /live -->
