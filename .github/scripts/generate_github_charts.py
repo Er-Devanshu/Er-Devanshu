@@ -57,6 +57,7 @@ ACRONYMS = {"ai", "aws", "bi", "etl", "llm", "ml", "nlp", "ocr", "rag", "sql"}
  
 IST = timezone(timedelta(hours=5, minutes=30))
 TODAY = datetime.now(IST).date()
+CAREER_START = date(2018, 2, 9)  # years of experience count from here
  
 NIGHT = "#0b0f2b"
 PANEL = "#171d52"
@@ -1879,7 +1880,7 @@ def draw_contact(note):
         f'<path d="M730 60c-7 0 -12 32 -12 68 0 38 4 66 8 88h8c4 -22 8 -50 8 -88 0 -36 -5 -68 -12 -68z" '
         f'fill="{VIOLET}"/>'
         f'{path("M717 216l3 26M743 216l-3 26", "#2a1038", 2)}{rect(714, 242, 32, 24, "#7a2f1d", 5)}</g></g>'
-        + text(36, 440, "This page rebuilds itself every six hours.", 24, "#f7d9e6")
+        + text(36, 440, "This page rebuilds itself every hour.", 24, "#f7d9e6")
     )
     save("contact", 840, 460, f"Got a data problem? Email me. {note}", body,
          "@keyframes balloon{50%{transform:translateY(-14px)}}.balloon{animation:balloon 7s ease-in-out infinite}"
@@ -1955,8 +1956,8 @@ def main():
     github = fetch_github()
  
     job = experience["roles"][0]
-    start = date.fromisoformat(site["careerStart"])
-    years = TODAY.year - start.year - ((TODAY.month, TODAY.day) < (start.month, start.day))
+    # One more on every 9 February.
+    years = TODAY.year - CAREER_START.year - ((TODAY.month, TODAY.day) < (CAREER_START.month, CAREER_START.day))
     communities = beyond["communities"]
     achievements = beyond["achievements"]
     certifications = credentials["certifications"]
@@ -2023,7 +2024,10 @@ def main():
     articles = article_panels()
     # Without a list of articles, the title still links to Medium.
     draw_title("articles", "What can that new AI model do?", "I write about it on Medium")
-    draw_title("year", "My last six months, as a sunrise.", "Every ray is one day on GitHub")
+    draw_title(
+        "year", "My last six months, as a sunrise.",
+        f"Every ray is one day on GitHub. Updated {short_date(TODAY, True)}.",
+    )
     draw_year(calendar, languages)
     draw_months(calendar)
     draw_contact(availability)
