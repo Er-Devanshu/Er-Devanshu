@@ -16,6 +16,7 @@ import math
 import os
 import random
 import re
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import defaultdict
@@ -194,8 +195,15 @@ def fetch(url, data=None, headers=None):
     request = urllib.request.Request(
         url, data=data, headers={"User-Agent": "profile-readme", **(headers or {})}
     )
-    with urllib.request.urlopen(request, timeout=45) as response:
-        return response.read()
+    for wait in (2, 6, None):
+        try:
+            with urllib.request.urlopen(request, timeout=45) as response:
+                return response.read()
+        except OSError as error:
+            # A busy server or a dropped connection gets two more tries. A refusal, such as 403, does not.
+            if wait is None or getattr(error, "code", 500) < 500:
+                raise
+            time.sleep(wait)
  
  
 def fetch_github():
@@ -1059,8 +1067,9 @@ def stamp_name(certification):
     code = re.search(r"\(([A-Z]+-\d+)\)", certification["name"])
     if code:
         return [code[1]], 80
-    name = re.sub(r"\b(AWS|Microsoft|Salesforce|Google|Databricks|Tableau|Certified)\b:?\s*", "",
-                  certification["name"]).upper() or certification["name"].upper()
+    # Only the issuer's own name goes: "Tableau Next" from Salesforce keeps its Tableau.
+    issuer = rf"\b(AWS|Certified|{re.escape(certification['issuer'])})\b:?\s*"
+    name = re.sub(issuer, "", certification["name"]).upper() or certification["name"].upper()
     # Room for the longest word, so that no word is broken up.
     room = max([176] + [display_width(word, 46) for word in name.split()])
     lines = balance(name, room, lambda line: display_width(line, 46))
@@ -2046,11 +2055,15 @@ def main():
     compose(rows)
  
     email = f"mailto:{site['email']}"
-    social = {item["label"]: item["url"] for item in site["socials"]}
+    # Found by address, so a new label in the portfolio changes nothing here.
+    linkedin, medium, tableau = (
+        next((item["url"] for item in site["socials"] if host in item["url"]), SITE)
+        for host in ("linkedin.com", "medium.com", "public.tableau.com")
+    )
     links = {
-        "hero": SITE, "btn-portfolio": SITE, "btn-linkedin": social["LinkedIn"], "btn-medium": social["Medium"],
-        "btn-tableau": social["Tableau Public"], "btn-email": email, "contact": email,
-        "title-articles": social["Medium"], "certifications": f"{SITE}credentials", "project-datapilot": DATAPILOT,
+        "hero": SITE, "btn-portfolio": SITE, "btn-linkedin": linkedin, "btn-medium": medium,
+        "btn-tableau": tableau, "btn-email": email, "contact": email,
+        "title-articles": medium, "certifications": f"{SITE}credentials", "project-datapilot": DATAPILOT,
         **{f"project-{scene}": PROJECTS_PAGE for scene in scenes[1:]},
         **{f"community-{n}": community["url"] for n, community in enumerate(communities, 1)},
         **{f"month-{n}": month_link(*month) for n, month in enumerate(months, 1)},
